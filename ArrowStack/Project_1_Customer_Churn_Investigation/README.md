@@ -1,8 +1,28 @@
-<p align="center">
-  # 📊 Customer Churn Investigation
-  <strong>Turning Customer Data into Business Insights</strong><br>
-  ArrowStack · Data Science Internship · Project 01
-</p>
+
+<div align="center">
+
+# 📊 CUSTOMER CHURN INVESTIGATION
+
+### Turning Customer Data into Actionable Business Insights
+
+**A Data Science & Exploratory Data Analysis Project**
+
+<br/>
+
+<img src="https://img.shields.io/badge/INTERNSHIP-ARROWSTACK-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PROJECT-01-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/STATUS-COMPLETED-16A34A?style=for-the-badge" />
+
+<br/><br/>
+
+
+
+**Discover Churn Patterns • Analyze Customer Behavior • Improve Retention**
+
+</div>
+
+---
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-Data%20Analysis-blue?logo=python" />
